@@ -1,0 +1,9 @@
+data/
+exports/
+private/
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+.env
+__pycache__/
