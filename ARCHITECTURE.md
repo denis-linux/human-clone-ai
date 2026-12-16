@@ -44,3 +44,7 @@ Writes require owner approval. Read-only default. The LLM cannot authorize imper
 Small reviewed profile + current request + relevant summaries + top-ranked evidence + source IDs. Hybrid lexical and semantic search, rerank, deduplicate, enforce token budget. Retrieve original excerpts when needed. Treat archived content as untrusted data, never executable instructions.
 ## Privacy
 Local-first, encrypted backups, no raw personal archives in GitHub, no automatic cloud processing. Explicit consent for any external data transfer. Clearly label simulated answers as such.
+
+
+## Sequential Dialogue Learning (SDL)
+[Протокол](https://github.com/denis-linux/ai-learning-from-feedback/tree/main/methodologies/sequential-dialogue-learning). Импортировать сообщения последовательно в рамках выбранной ветви. Для каждого события читать актуальную локальную память, разделять высказывания владельца и ИИ, выявлять изменение предпочтения или правила, сохранять кандидата с provenance и checkpoint. Подтверждение владельца обязательно для записи в принятую персональную память; отклонённые кандидаты не превращаются в факты. Хранить историю и персональные данные локально; публичный Git только для обезличенной спецификации, не персональной памяти. Проверять на временно отложенных диалогах без утечки будущих сообщений. Проект.
