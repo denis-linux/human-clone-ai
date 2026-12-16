@@ -1,0 +1,5 @@
+runtime/
+knowledge/
+*.log
+*.json
+.env*
