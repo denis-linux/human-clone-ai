@@ -36,3 +36,7 @@ CoALA provides the cognitive architecture; Generative Agents provides experience
 
 ## Privacy
 This repository contains design documents only. Never commit personal exports, databases, secrets or private conversations. Test using synthetic data first. Require explicit permission before sending personal data to external models or acting on behalf of the owner.
+
+
+## Sequential Dialogue Learning
+[Архитектура](ARCHITECTURE.md) дополнена последовательным извлечением опыта из чатов с сохранением происхождения, версий, checkpoint и подтверждением владельца. Проект.
