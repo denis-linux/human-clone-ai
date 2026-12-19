@@ -9,15 +9,30 @@
     "backend": "configurable local OpenAI-compatible LLM"
   },
   "done": [
-    1
+    1,
+    2
   ],
-  "next": 2,
-  "next_action": "Implement storage.py and deterministic append/export tests",
+  "next": 3,
+  "next_action": "Implement llm.py and local mock HTTP test",
   "requires": [
     "Python standard library",
-    "synthetic records"
+    "local mock HTTP server"
   ],
-  "acceptance": "A then B retains A+B; duplicate source skipped; full Markdown rebuilt from canonical records",
-  "status": "design only; no runnable implementation yet",
-  "resume": "далее"
+  "acceptance": "Configurable OpenAI-compatible client returns assistant text and reports HTTP/context errors; no external API required",
+  "status": "storage implemented; two local unittest tests passed; end-to-end not tested",
+  "resume": "далее",
+  "last_result": {
+    "files": [
+      "storage.py",
+      "test_storage.py"
+    ],
+    "test": "python -m unittest -v test_storage",
+    "passed": 2,
+    "failed": 0,
+    "limitations": [
+      "single writer",
+      "Python 3.11+ for file_hash",
+      "synthetic records only"
+    ]
+  }
 }
