@@ -30,3 +30,6 @@ Start with end-to-end trials of OpenSelf, LifeContextOS and MemBridge; choose on
 
 ## QAE/1 — direct-context baseline (19.12.2026)
 Исследовательская гипотеза: упорядоченные пары вопрос/ответ из работ полезнее простого корпуса для продолжения задач. Сначала прямое in-context предоставление опыта, не fine-tuning. Сравнить no context / original works / QAE с равным бюджетом и независимыми задачами. Отдельно измерить потерю доказательств, зависимостей и контекстные ограничения. Новые внешние источники не проверялись, эксперимент не выполнен. [Протокол](https://github.com/denis-linux/methodology/blob/main/question-answer-experience.md).
+
+## QAE/1 — direct-context baseline (19.12.2026)
+Гипотеза: упорядоченные пары вопрос/ответ полезнее простого корпуса для продолжения задач. Сначала прямое in-context предоставление опыта, не fine-tuning. Сравнить no context / original works / QAE с равным бюджетом и независимыми задачами. Измерить потерю доказательств, зависимостей и ограничения контекста. Новые внешние источники не проверялись, эксперимент не выполнен. [Протокол](https://github.com/denis-linux/methodology/blob/main/question-answer-experience.md).
