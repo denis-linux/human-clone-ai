@@ -27,3 +27,6 @@ Documentation-level research only; no installation or runtime verification yet. 
 | [AGI](https://github.com/denis-linux/AGI) | Functional processors, attention and escalation |
 | [Methodology](https://github.com/denis-linux/methodology) | Procedural knowledge and experience mining |
 Start with end-to-end trials of OpenSelf, LifeContextOS and MemBridge; choose one memory backend, not all. Fall back to SQLite + FTS5 + multilingual embeddings + MCP if candidates fail.
+
+## QAE/1 — direct-context baseline (19.12.2026)
+Исследовательская гипотеза: упорядоченные пары вопрос/ответ из работ полезнее простого корпуса для продолжения задач. Сначала прямое in-context предоставление опыта, не fine-tuning. Сравнить no context / original works / QAE с равным бюджетом и независимыми задачами. Отдельно измерить потерю доказательств, зависимостей и контекстные ограничения. Новые внешние источники не проверялись, эксперимент не выполнен. [Протокол](https://github.com/denis-linux/methodology/blob/main/question-answer-experience.md).
