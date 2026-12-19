@@ -1,0 +1,36 @@
+[
+  {
+    "id": "perelman_research_assistant",
+    "keywords": [
+      "поток риччи",
+      "потока риччи",
+      "ricci flow",
+      "геометризация",
+      "geometrization",
+      "пуанкаре",
+      "poincare"
+    ],
+    "scope": "Published geometric analysis results; not Grigori Perelman himself.",
+    "evidence": [
+      "perelman/EXPERIENCE-SEED.md",
+      "https://arxiv.org/abs/math/0211159",
+      "https://arxiv.org/abs/math/0303109",
+      "https://arxiv.org/abs/math/0307245"
+    ],
+    "status": "abstract_seed_only"
+  },
+  {
+    "id": "systems_engineering_demo",
+    "keywords": [
+      "linux",
+      "линукс",
+      "ядро",
+      "kernel",
+      "драйвер",
+      "driver"
+    ],
+    "scope": "Synthetic routing fixture, not a trained expert or real employee.",
+    "evidence": [],
+    "status": "fixture_only"
+  }
+]
