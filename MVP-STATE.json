@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "goal": "working QAE MVP, not quality optimization",
+  "architecture": {
+    "producer": "ingest.py",
+    "store": "data/experience.jsonl + EXPERIENCE.md",
+    "consumer": "ask.py",
+    "context": "full latest experience on every request",
+    "backend": "configurable local OpenAI-compatible LLM"
+  },
+  "done": [
+    1
+  ],
+  "next": 2,
+  "next_action": "Implement storage.py and deterministic append/export tests",
+  "requires": [
+    "Python standard library",
+    "synthetic records"
+  ],
+  "acceptance": "A then B retains A+B; duplicate source skipped; full Markdown rebuilt from canonical records",
+  "status": "design only; no runnable implementation yet",
+  "resume": "далее"
+}
