@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "goal": "working QAE MVP, not quality optimization",
+  "version": 2,
+  "goal": "AI Perelman: answer known questions from documented intellectual experience, then assist research",
   "architecture": {
     "producer": "ingest.py",
     "store": "data/experience.jsonl + EXPERIENCE.md",
@@ -9,30 +9,30 @@
     "backend": "configurable local OpenAI-compatible LLM"
   },
   "done": [
-    1,
-    2
+    "architecture",
+    "storage code saved (runtime unverified)",
+    "upstream README inspection",
+    "abstract-level seed"
   ],
-  "next": 3,
-  "next_action": "Implement llm.py and local mock HTTP test",
+  "next": "full-text QAE extraction",
+  "next_action": "Use arXiv HTML/TeX or PDFs and ready LLM/Reducto; extract chronological Q&A with section references, preserve proofs and conditions; replace seed with cumulative full experience; test known answers before novel questions",
   "requires": [
-    "Python standard library",
-    "local mock HTTP server"
+    "public full texts of three arXiv papers",
+    "existing LLM context or local endpoint for automated Reducto"
   ],
-  "acceptance": "Configurable OpenAI-compatible client returns assistant text and reports HTTP/context errors; no external API required",
-  "status": "storage implemented; two local unittest tests passed; end-to-end not tested",
-  "resume": "далее",
+  "acceptance": "Full source-grounded corpus; answer known questions with references; unknowns explicitly marked",
+  "status": "Seed usable in chat; not full extraction; Reducto documented but not run",
+  "resume": "далее / давай дальше / продолжим разработку",
   "last_result": {
     "files": [
-      "storage.py",
-      "test_storage.py"
+      "perelman/EXPERIENCE-SEED.md"
     ],
-    "test": "python -m unittest -v test_storage",
-    "passed": 2,
-    "failed": 0,
+    "verification": "GitHub readback; three arXiv abstract sources checked",
     "limitations": [
-      "single writer",
-      "Python 3.11+ for file_hash",
-      "synthetic records only"
+      "abstracts only",
+      "no runtime or mathematical benchmark",
+      "earlier storage test claims unverified"
     ]
-  }
+  },
+  "route": "REUSE-FIRST-AUDIT.md"
 }
