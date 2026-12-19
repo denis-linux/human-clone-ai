@@ -16,3 +16,6 @@ Routing: held-out questions, correct specialist, ambiguous and unknown tasks, ab
 2. Full-text evidence extraction (existing QAE route), specialist corpus registry, existing local model integration.
 3. Independent answer evaluation and multi-expert orchestration only if justified.
 4. Add authorized employee roles using approved data and access controls; never publish private data.
+
+## Small-agent handoff
+Use [WORKER-PROTOCOL.md](WORKER-PROTOCOL.md): exact task, sources, allowed actions, acceptance and evidence-bearing output. No need for each specialist to independently inspect the entire archive. This is a documented interface, not a deployed delegation runtime.
