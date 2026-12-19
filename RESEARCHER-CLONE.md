@@ -35,3 +35,6 @@ list_works(as_of), get_steps(work_id), get_checkpoint(as_of), search_methods(que
 
 ## Приоритетный MVP — QAE/1
 Уточнение пользователя: не клон человека, а клон доступного интеллектуального опыта. Минимальный pipeline: упорядоченные работы → пары вопрос/ответ → EXPERIENCE.md → текущий чат LLM → следующий вопрос → проверенный ответ → обновление файла. Сложные модули выше — опциональное масштабирование, только после измерения необходимости. [Методология](https://github.com/denis-linux/methodology/blob/main/question-answer-experience.md).
+
+## Приоритетный MVP — QAE/1
+Работы → упорядоченные пары вопрос/ответ → EXPERIENCE.md → текущий чат LLM → следующий вопрос → проверенный ответ → обновление файла. Остальные модули опциональны. [Методология](https://github.com/denis-linux/methodology/blob/main/question-answer-experience.md).
