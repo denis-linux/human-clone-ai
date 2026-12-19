@@ -40,3 +40,6 @@ This repository contains design documents only. Never commit personal exports, d
 
 ## Sequential Dialogue Learning
 [Архитектура](ARCHITECTURE.md) дополнена последовательным извлечением опыта из чатов с сохранением происхождения, версий, checkpoint и подтверждением владельца. Проект.
+
+## Intelligence Clone — уточнение цели 19.12.2026
+Клонируем интеллектуальный опыт, не человека. Приоритетный MVP: [QAE/1](https://github.com/denis-linux/methodology/blob/main/question-answer-experience.md), один файл EXPERIENCE.md с упорядоченными вопросами и ответами, загружаемый прямо в чат. [Архитектура](RESEARCHER-CLONE.md). Без обязательного fine-tuning, MCP или RAG; результат проверить.
