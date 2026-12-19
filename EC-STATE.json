@@ -1,0 +1,17 @@
+{
+  "project": "EC/1",
+  "status": "routing baseline tested; not full system",
+  "tests": {
+    "passed": 6,
+    "total": 6,
+    "method": "local unittest; Git blob hashes matched",
+    "router_sha": "ec80eeab4679171419d38b6964e4cec97000707c",
+    "tests_sha": "a7ad7e5c532666ac28f0eeaa6abfacb315c0265d"
+  },
+  "next": "Reuse existing QAE full-text extraction, connect existing local LLM, independently evaluate answers and compare semantic routing with AutoGen. No claim of person-level equivalence.",
+  "limitations": [
+    "keyword matching only",
+    "one abstract-level evidence seed and one synthetic fixture",
+    "no LLM runtime or end-to-end delegation tested"
+  ]
+}
